@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T20:31:21.557457Z",
+  "generated_at": "2026-12-04T00:06:58.666329Z",
   "timezone": "Asia/Shanghai",
   "root_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
   "history_url": "https://waytoagi.feishu.cn/wiki/FjiOwWp2giA7hRk6jjfcPioCnAc",
@@ -38,7 +38,7 @@
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
-  "count_7d": 39,
+  "count_7d": 32,
   "updates_7d": [
     {
       "date": "2026-12-02",
@@ -198,41 +198,6 @@
     {
       "date": "2026-11-28",
       "title": "同样让 AI 操作电脑，为什么有的会抢走鼠标，有的却能在后台安静干活？一同来了解下！",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "装好 DeepSeek Harness，面对一堆插件却不知道从哪开始？老金这篇图文教程从安装、连接模型和选择文件夹讲起，带你先跑通读资料、改稿、定时写周报，再按需求扩展 Excel 报价表、视频脚本与分镜、费用查看、长对话压缩，以及飞书派活和手机远程操作。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "看完这篇，希望可以帮你在 AI 视频制作过程中关于选工具、后期制作、画面配音、镜头语言这些方面产生一些新的思考。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "照搬爆款视频提示词，眨眼、转头都对了，脸却变成另一个人？作者复盘了自己用 Muse 生成人像视频的翻车过程。做 AI 人像视频的朋友，可以参考他的改法，或许可以帮你分清爆款提示词里哪些值得学、哪些必须重写。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "收藏了一堆 Agent 教程，还是不知道从哪篇开始？作者把 Anthropic 的免费官方资料排成了三层学习路线：先学会交代任务和检查结果，再学工具与 Skill 的搭建，最后理解 Harness——让模型调用工具、记住进度、持续干活的配套系统。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "如果 AI 能做完大多数工作，人还要靠什么证明自己的价值？冯骥从内容行业的变化谈起，提出一个值得警惕的判断：创作门槛降低，未必意味着普通人更容易谋生，流量、算力和收益仍可能向少数平台集中。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "只是想让 AI 转告一个建议，它却直接开始改代码——工具很强，用着别扭，未必是你不会用。元子在工程师搭建的 Agent 空间里待了一个月，发现运营与研发在沟通、看数据和做决策时，有着不同的习惯，最后摸索出三个办法，一起来看看！",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "AI 写稿越来越快，为什么写出来的东西却越来越像？作者分享了自己的 7 步创作流程，适合想提高写作效率、又不想丢掉个人表达的创作者仔细看看。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
